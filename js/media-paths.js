@@ -19,7 +19,7 @@ const SITE_MEDIA = {
   siteVersion: 2,
   logoSvg: furnitureSvg('<path d="M8 44V24h8v12h32V24h8v20M8 36h48M12 44v8m40-8v8m-28-25h16"/>'),
   banners: [
-    { id: "b1", image: "" },
+    { id: "b1", image: "assets/banners/photo_2026-12-01_09-17-11.jpg_3d6d98a4_HD_Compressed.webp" },
     { id: "b2", image: "" },
     { id: "b3", image: "" }
   ],
