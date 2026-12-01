@@ -49,6 +49,10 @@ const SITE_MEDIA = {
     custom: furnitureIcons.custom,
     finish: furnitureIcons.polish
   },
-  servicePhotos: {},
+  servicePhotos: {
+    3: "assets/photos/photo_2026-12-01_18-55-49_HD_Compressed.webp",
+    5: "assets/photos/photo_2026-12-01_18-55-53_HD_Compressed.webp",
+    6: "assets/photos/photo_2026-12-01_18-55-56_HD_Compressed.webp"
+  },
   youtubeVideoUrl: ""
 };
