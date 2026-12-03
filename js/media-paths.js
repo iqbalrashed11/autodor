@@ -53,6 +53,8 @@ const SITE_MEDIA = {
     3: "assets/photos/photo_2026-12-01_18-55-49_HD_Compressed.webp",
     5: "assets/photos/photo_2026-12-01_18-55-53_HD_Compressed.webp",
     6: "assets/photos/photo_2026-12-01_18-55-56_HD_Compressed.webp"
-  },
+    1:
+"assets/photos/Create_3D_product_photo_bb1a7134.jpg"
+},
   youtubeVideoUrl: ""
 };
