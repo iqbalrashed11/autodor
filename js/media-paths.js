@@ -68,9 +68,9 @@ const SITE_MEDIA = {
     3: "assets/photos/Combining_four_product_photos_5a0f18cf.jpg",
     4: "assets/photos/photo_2026-12-01_18-55-49_HD_Compressed.webp",
     5: "assets/photos/Remove_background_to_make_PNG_407ebbad.jpg",
-    6: "assets/photos/photo_2026-12-01_18-55-56_HD_Compressed.webp",
+    6: "assets/photos/1000013630_compressed.webp",
     7: "assets/photos/White_background_product_photo_e…_1e7ac46e.jpg",
-    8: "assets/photos/1000013630_compressed.webp",
+    8: "",
     9: "",
     10: "",
     11: ""
