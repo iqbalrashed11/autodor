@@ -72,7 +72,7 @@ const SITE_MEDIA = {
     7: "assets/photos/White_background_product_photo_e…_1e7ac46e.jpg",
     8: "",
     9: "assets/photos/1000013642_compressed.webp",
-    10: "",
+    10: "assets/photos/1000013657_compressed.webp",
     11: ""
   },
   youtubeVideoUrl: ""
