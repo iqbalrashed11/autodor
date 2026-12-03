@@ -71,7 +71,7 @@ const SITE_MEDIA = {
     6: "assets/photos/1000013630_compressed.webp",
     7: "assets/photos/White_background_product_photo_e…_1e7ac46e.jpg",
     8: "",
-    9: "",
+    9: "assets/photos/1000013642_compressed.webp",
     10: "",
     11: ""
   },
