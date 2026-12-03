@@ -70,7 +70,7 @@ const SITE_MEDIA = {
     5: "assets/photos/Remove_background_to_make_PNG_407ebbad.jpg",
     6: "assets/photos/photo_2026-12-01_18-55-56_HD_Compressed.webp",
     7: "assets/photos/White_background_product_photo_e…_1e7ac46e.jpg",
-    8: "",
+    8: "assets/photos/1000013630_compressed.webp",
     9: "",
     10: "",
     11: ""
