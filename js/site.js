@@ -98,7 +98,7 @@ function initContent() {
   document.getElementById('navWa').href = `https://wa.me/${c.contact.whatsapp}`;
   document.getElementById('mobileWa').href = `https://wa.me/${c.contact.whatsapp}`;
   const directionsLink = document.querySelector('.map-actions a');
-  if (directionsLink) directionsLink.href = `https://maps.google.com/?q=${encodeURIComponent(c.contact.address)}`;
+  if (directionsLink) directionsLink.href = c.contact.mapUrl || `https://maps.google.com/?q=${encodeURIComponent(c.contact.address)}`;
 
   // About & Video
   document.getElementById('aboutTag').innerText = c.about.tag;
