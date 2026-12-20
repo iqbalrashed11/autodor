@@ -20,7 +20,7 @@ const SITE_CONTENT = {
     phone: "01915141603",
     whatsapp: "8801743297183",
     address: "সানারপাড় রহিম মার্কেট, সিদ্ধিরগঞ্জ, নারায়ণগঞ্জ, ঢাকা।",
-    mapUrl: "https://maps.app.goo.gl/34TX2Gq3UZkwPFAT7"
+    mapUrl: "https://maps.app.goo.gl/38aA2KixvY59X4g68"
   },
 
   // ---------------------------------------------------------------------------------------
