@@ -22,7 +22,7 @@ function init5SecAutoChat() {
     if (win && win.classList.contains('hidden')) {
       win.classList.remove('hidden');
     }
-  }, 5000);
+  }, 120000);
 }
 
 function toggleChatWindow() {
