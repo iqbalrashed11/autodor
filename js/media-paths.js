@@ -72,8 +72,8 @@ const SITE_MEDIA = {
     7: "assets/photos/7.webp",
     8: "assets/photos/8.webp",
     9: "assets/photos/9.webp",
-    10: "assets/photos/1000013657_compressed.webp",
-    11: "assets/photos/1000013670_compressed.webp"
+    10: "assets/photos/10.webp",
+    11: "assets/photos/11.webp"
   },
   youtubeVideoUrl: ""
 };
